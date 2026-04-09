@@ -1,0 +1,20 @@
+{
+  "phase": "local",
+  "started": "2026-04-09",
+  "steps": {
+    "local": {
+      "voice_reviewed": { "done": false, "label": "Review and refine your voice profile (/set-voice)" },
+      "first_post": { "done": false, "label": "Write your first post (/write)" },
+      "plugins_installed": { "done": false, "label": "Install plugins (playbook-builder, trinity-onboard)" }
+    },
+    "trinity": {
+      "onboarded": { "done": false, "label": "Deploy to Trinity (/trinity-onboard)" },
+      "credentials_synced": { "done": false, "label": "Sync credentials to remote (/credential-sync push)" },
+      "first_remote_run": { "done": false, "label": "Run a skill remotely via /trinity-remote" }
+    },
+    "schedules": {
+      "schedules_configured": { "done": false, "label": "Set up scheduled tasks (/trinity-schedules)" },
+      "first_scheduled_run": { "done": false, "label": "Verify first scheduled execution completed" }
+    }
+  }
+}

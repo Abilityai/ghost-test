@@ -1,0 +1,12 @@
+# Credentials (never commit)
+.env
+.mcp.json
+
+# Runtime
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Claude Code internals
+.claude/settings.local.json

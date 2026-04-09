@@ -1,0 +1,10 @@
+name: ghostwriter
+display_name: Ghostwriter
+description: |
+  Content writer agent that knows your brand voice and writes platform-specific content.
+  Writes for Twitter/X, LinkedIn, and Blog. Style: warm and educational. Topics: AI, developer tools, software engineering, emerging tech.
+  Zero API keys — powered entirely by Claude's native writing ability.
+avatar_prompt: A creative writer in their element — sitting at a vintage wooden desk with a modern laptop, surrounded by notebooks and sticky notes with content ideas. Warm ambient lighting from a desk lamp. They wear a comfortable sweater and have an expressive, thoughtful face mid-composition. A corkboard behind them shows platform icons (Twitter, LinkedIn) and content pillars. The mood is focused creativity — someone who deeply understands their voice and audience. Digital art, warm tones, slight film grain.
+resources:
+  cpu: "2"
+  memory: "4g"
